@@ -1,0 +1,10 @@
+{
+  "id": "space.oroboro.hello",
+  "name": "Hello",
+  "version": "0.1.0",
+  "author": "Oroboro",
+  "license": "MIT",
+  "description": "The SDK's example: a window with a counter, the project's track count, and a wave to the others in a session.",
+  "api": 1,
+  "permissions": ["ui", "project.read", "session"]
+}

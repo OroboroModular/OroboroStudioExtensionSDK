@@ -1,0 +1,22 @@
+{
+  "id": "space.oroboro.transpose",
+  "name": "Transpose",
+  "version": "0.1.0",
+  "author": "Oroboro",
+  "license": "MIT",
+  "description": "The SDK's example of a note effect, in C: every note moved up or down.",
+  "api": 1,
+  "permissions": ["audio"],
+  "devices": [
+    {
+      "id": "transpose",
+      "name": "Transpose",
+      "role": "note",
+      "description": "Every note moved by semitones and octaves",
+      "params": [
+        { "id": 0, "name": "Semitones", "min": -12, "max": 12, "default": 0, "unit": "st", "whole": true },
+        { "id": 1, "name": "Octaves", "min": -3, "max": 3, "default": 0, "unit": "oct", "whole": true }
+      ]
+    }
+  ]
+}
