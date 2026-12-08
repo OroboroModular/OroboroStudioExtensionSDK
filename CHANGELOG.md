@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-08
+
+- The macOS archive of `oroext`: the build for Apple silicon and Intel Macs passes its check (it
+  read the two in one order only), so the release has it beside the Windows and Linux ones.
+
 ## [0.1.0] - 2026-12-07
 
 - Doom Deathmatch moved out of the SDK, into a repository of its own: OroboroStudioExtensions,
